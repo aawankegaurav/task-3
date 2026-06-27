@@ -1,0 +1,19 @@
+{
+  "business_name": "ABC Traders",
+  "gst_number": "27ABCDE1234F1Z5",
+  "pan_number": "ABCDE1234F",
+  "industry": "Retail",
+  "business_age": 5,
+  "annual_revenue": 12000000,
+  "employees": 18
+}
+
+{
+  "profile_id": 1,
+  "monthly_revenue": 850000,
+  "monthly_expenses": 600000,
+  "upi_income": 650000,
+  "upi_expenses": 420000,
+  "gst_filed": true,
+  "employees": 18
+}
